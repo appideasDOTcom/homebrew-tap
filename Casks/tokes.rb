@@ -2,7 +2,7 @@
 # (packaging/homebrew/tokes.rb), not this file.
 cask "tokes" do
   version "1.6.0"
-  sha256 "5c65b8d85e457978cb49deb735000536e4225a863093add0168e39c03f574667"
+  sha256 "dcebb690ba918cc2c23a31c11438dae50d2655452016c64770d53b82bd63921e"
 
   url "https://github.com/appideasDOTcom/tokes-app/releases/download/v#{version}/Tokes-#{version}.zip"
   name "Tokes"
