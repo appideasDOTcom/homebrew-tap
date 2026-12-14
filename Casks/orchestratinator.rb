@@ -1,6 +1,6 @@
 cask "orchestratinator" do
-  version "0.18.6"
-  sha256 "f61300551d847194569dd54ff7c002965f4f31279dbd2936bb5ddd02e00b878a"
+  version "0.19.2"
+  sha256 "b69ef0e94df36f1d59c28ed238c3b92ee3fb04df6a6de1603235c254d638a20f"
 
   url "https://appideas-mcp-orchestratinator-release.sfo3.cdn.digitaloceanspaces.com/desktop-app/darwin/arm64/Orchestratinator-#{version}-arm64.dmg"
   name "Orchestratinator"
